@@ -8,6 +8,8 @@ A tiny Python program that prints a one-line Yelp review spoken by a packet of i
 
 > ★★☆☆☆ Management punched my brick through the wrapper, ate the dry crumbs over the sink, then called it dinner. Health code violation.
 
+The noodles write like the pettiest Yelp reviewer alive: two stars, a complaint to management, and a health code violation filed over crumbs eaten above the sink.
+
 ## Run
 
 ```sh

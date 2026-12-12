@@ -1,4 +1,9 @@
-"""Print a one-line Yelp review from a packet of instant noodles."""
+"""Print a one-line Yelp review from a packet of instant noodles.
+
+The voice is the petty Yelp reviewer at full strength: a two-star rating,
+a complaint about management, and a health code violation for eating dry
+crumbs over the sink and calling it dinner.
+"""
 
 LINE = (
     "★★☆☆☆ Management punched my brick through the wrapper, ate the dry "
