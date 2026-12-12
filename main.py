@@ -1,9 +1,8 @@
 """Print a one-line Yelp review from a packet of instant noodles."""
 
 LINE = (
-    "★★☆☆☆ Third packet this week, boiled at 2:07 a.m. in your unwashed mug "
-    "with a 9 a.m. deadline looming: I taste like comfort, but I am proof "
-    "you chose salt over sleep again and will blame the week."
+    "★★☆☆☆ Management punched my brick through the wrapper, ate the dry "
+    "crumbs over the sink, then called it dinner. Health code violation."
 )
 
 
